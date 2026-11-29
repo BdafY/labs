@@ -1,15 +1,15 @@
-![alt text](<2026-11-29 (4).png>)
+![alt text](<itog1.png>)
 git status и git log
-![alt text](<2026-11-29 (6).png>)
+![alt text](<itog2.png>)
 обновлённый git status
-![alt text](<2026-11-29 (8).png>)
+![alt text](<itog3.png>)
 снова обновлённый гит статус
-![alt text](<2026-11-29 (9).png>)
+![alt text](<itog4.png>)
 снова обновлённый гит статус
-![alt text](<2026-11-29 (10).png>)
+![alt text](<itog5.png>)
 снова обновлённый гит статус
-![alt text](<2026-11-29 (11).png>)
+![alt text](<itog6.png>)
 снова обновлённый гит статус
-![alt text](<2026-11-29 (12).png>)
-![alt text](<2026-11-29 (13).png>)
+![alt text](<itog7.png>)
+![alt text](<itog8.png>)
 снова обновлённый гит статус
