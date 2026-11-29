@@ -10,3 +10,4 @@ void bubbleSort(int arr[], int n) {
     }
 }
 //Comment uga-buga
+//Бу
