@@ -13,3 +13,4 @@ git status и git log
 ![alt text](<itog7.png>)
 ![alt text](<itog8.png>)
 снова обновлённый гит статус
+![alt text](<itog9.png>)
